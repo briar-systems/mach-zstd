@@ -14,7 +14,7 @@ Add the dependency to `mach.toml`:
 ```toml
 [dep.zstd]
 git = "https://github.com/briar-systems/mach-zstd"
-ref = "branch/dev"
+version = "^0.1.0"
 ```
 
 Then import the decoder module by its source path in the package, as the example below does with `use D: zstd.decode;`.
